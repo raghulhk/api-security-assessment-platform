@@ -1,0 +1,15 @@
+
+
+services:
+  api-security-framework:
+    build: .
+
+    container_name: api-security-framework
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - .:/app
+
+    restart: always
